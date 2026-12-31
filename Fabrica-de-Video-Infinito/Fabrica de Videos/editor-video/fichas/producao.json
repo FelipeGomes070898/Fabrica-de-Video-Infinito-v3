@@ -1,0 +1,41 @@
+{
+  "_leia": "Manifesto de produção (Fluxo B). Criado por `producao.py novo`; você preenche o visual de cada cena. Campos com _ são comentários e são ignorados. Tempo em segundos da CENA; 'em' aceita a palavra falada (medida na voz) ou um número.",
+  "versao": 1,
+  "titulo": "Como este vídeo foi feito",
+  "formato": "9:16",
+  "fps": 30,
+  "idioma": "pt-BR",
+  "objetivo": "mostrar o processo de produção enquanto ele é explicado",
+  "publico": "donos de negócio que anunciam no Meta",
+  "destino": "meta",
+  "_destino": "preset de volume (helpers/destinos.py): meta, tiktok, youtube, web, podcast, broadcast",
+  "voz": {"motor": "local", "voice_id": null, "model_id": "eleven_multilingual_v2", "voice_settings": null, "seed": null,
+          "_motor": "local = rascunho (voz do sistema); elevenlabs = voz autorizada da pessoa (pago, --confirmo-custo); gravada = a pessoa gravou ('audio' em cada cena)"},
+  "avatar": {"usar": false, "avatar_id": null, "_": "avatar que a pessoa já tem no HeyGen; nada é criado"},
+  "trilha": {"arquivo": null, "abaixo_da_voz": 22, "_": "música com direito de uso; entra com duck no juntar"},
+  "estilo": {"fundo": "#0c0d13", "tinta": "#f5f5f7", "destaque": "#ff7a1a"},
+  "legenda": {"ligada": true, "max_palavras": 3},
+  "cenas": [
+    {
+      "id": "c01",
+      "narracao": "Este vídeo foi montado por código, e você vai ver cada etapa enquanto eu falo dela.",
+      "respiro": 0.3,
+      "visual": {
+        "fundo": null,
+        "_fundo": "null = cor do estilo com brilho; 'assets/x.png' desliza devagar (sem escala); 'assets/x.mp4' toca mudo",
+        "escurecer": 0.35,
+        "avatar": true,
+        "_avatar": "true = pede avatar (avatar_heygen.py troca pelo arquivo baixado); 'assets/eu.mp4' = vídeo já pronto",
+        "avatar_posicao": "baixo",
+        "texto": [
+          {"texto": "Montado por *código*", "em": "montado", "sai": null, "estilo": "titulo", "lugar": "topo",
+           "_": "*parte* sai na cor de destaque; cada palavra entra quando é dita"}
+        ],
+        "legenda": true
+      },
+      "sfx": [{"arquivo": "assets/click.wav", "em": "codigo", "volume": 0.5}],
+      "_fontes": "registre origem e licença de toda imagem/vídeo de banco em assets/credits.json (fetch_images.py já faz)",
+      "estado": {"narracao": "pendente"}
+    }
+  ]
+}

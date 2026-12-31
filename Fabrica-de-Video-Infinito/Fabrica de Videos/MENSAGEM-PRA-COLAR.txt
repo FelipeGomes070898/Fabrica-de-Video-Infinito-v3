@@ -1,0 +1,5 @@
+Oi! Quero instalar a Fábrica de Vídeos neste computador.
+
+Abre a pasta "Fabrica de Videos" que veio no arquivo Fabrica-de-Video-Infinito (procura em Downloads e na Mesa), lê o INSTALAR.md dela inteiro e segue do começo ao fim.
+
+Eu não sei programar: faz tudo você, fala comigo em português simples e me pede só pra clicar em "permitir".
