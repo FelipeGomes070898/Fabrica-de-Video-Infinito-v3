@@ -10,13 +10,16 @@ Notebook que instala e usa o motor de vídeo (OpenField + ComfyUI + LTX-2.5) no 
 
 ## Como usar
 1. No Colab: *Arquivo → Fazer upload de notebook* e envie `Fabrica-de-Video-Infinito-Colab.ipynb`.
-2. Rode as células na ordem: 1 (GPU), 2 (token), 3 (scripts), 4 (instalar, 15 a 25 min, espere o `PRONTO`).
+2. Rode as células na ordem: 1 (GPU), 2 (token), 3 (scripts), 4 (instalar, 15 a 25 min, espere o `PRONTO`) e 4b (corrige o `comfy-aimdo` e reinicia o ComfyUI, uma vez).
 3. Célula 5: envie a imagem. Célula 5b: renomeia para `cena1.png` (só se houver uma imagem).
 4. Célula 6: gerar (o movimento em inglês). Célula 7: ver e baixar.
 5. Célula 8 (opcional): abre o painel web do OpenField. Célula 9 (opcional): junta as cenas.
 
 ## O que a célula 4 corrige
 O Python 3.13 do Colab não consegue criar ambientes virtuais (`ensurepip ... exit status 1`), e o instalador original para nesse ponto. A célula usa o Python do sistema (`/usr/bin/python3`) ou, se ele também falhar, o `uv`, e refaz o script a partir do original.
+
+## Correção da célula 4b
+O ComfyUI v0.38.2 exige `comfy-aimdo==0.5.5`. Uma extensão pode trocar essa versão, e a geração falha com `No module named 'comfy_aimdo.model_mmap'`. A célula 4b reinstala a versão certa e reinicia o ComfyUI.
 
 ## Limites
 - Só o modelo LTX-2.5 é baixado. Apps do painel que dependem de outros modelos (imagem, upscale, 3D) não funcionam sem os pesos deles.
